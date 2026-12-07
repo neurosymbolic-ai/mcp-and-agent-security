@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "MCP & AI Agent Security Directory: Scanners, MicroVM Sandboxes, Safe Text-to-SQL & Deterministic Pre-Execution Airlocks"
+message: "If you reference this taxonomy, comparison dataset, or executable reference suite in research or engineering documentation, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "Neuro-Symbolic AI Open Collective"
+repository-code: "https://github.com/neurosymbolic-ai/mcp-and-agent-security"
+url: "https://neurosymbolic-ai.github.io/mcp-and-agent-security/"
+license: CC-BY-4.0
+version: "2026.12"
+date-released: "2026-12-07"
+keywords:
+  - "MCP security"
+  - "Model Context Protocol"
+  - "prompt injection"
+  - "tool poisoning"
+  - "Text-to-SQL security"
+  - "agent guardrails"
+  - "Cedar"
+  - "OPA"

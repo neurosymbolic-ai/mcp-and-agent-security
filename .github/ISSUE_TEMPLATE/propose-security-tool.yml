@@ -1,0 +1,17 @@
+name: "🛡️ Propose an MCP Scanner, Sandbox, or Symbolic Airlock"
+description: "Suggest an open-source AI agent security tool, sandbox, or deterministic guardrail."
+title: "[Agent Security]: "
+labels: ["security", "mcp"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Tool / Pattern Name & Repository URL
+    validations:
+      required: true
+  - type: textarea
+    id: threat
+    attributes:
+      label: Threat Mitigated, Technical Mechanism & License
+    validations:
+      required: true
