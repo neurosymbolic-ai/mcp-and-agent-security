@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://neurosymbolic-ai.github.io/mcp-and-agent-security/</loc><lastmod>2026-12-07</lastmod><priority>1.0</priority></url>
-  <url><loc>https://neurosymbolic-ai.github.io/mcp-and-agent-security/guides/mcp-poisoning-scanners-and-gateways.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-  <url><loc>https://neurosymbolic-ai.github.io/mcp-and-agent-security/guides/garak-pyrit-promptfoo-and-scanners.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-  <url><loc>https://neurosymbolic-ai.github.io/mcp-and-agent-security/guides/firecracker-gvisor-nsjail-and-wasm.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-  <url><loc>https://neurosymbolic-ai.github.io/mcp-and-agent-security/guides/sql-ast-allowlisting-and-postgres-rls.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-  <url><loc>https://neurosymbolic-ai.github.io/mcp-and-agent-security/guides/cedar-opa-z3-and-symbolic-airlocks.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/mcp-and-agent-security/</loc><lastmod>2026-04-20</lastmod><priority>1.0</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/mcp-and-agent-security/guides/mcp-poisoning-scanners-and-gateways.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/mcp-and-agent-security/guides/garak-pyrit-promptfoo-and-scanners.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/mcp-and-agent-security/guides/firecracker-gvisor-nsjail-and-wasm.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/mcp-and-agent-security/guides/sql-ast-allowlisting-and-postgres-rls.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/mcp-and-agent-security/guides/cedar-opa-z3-and-symbolic-airlocks.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
 </urlset>
