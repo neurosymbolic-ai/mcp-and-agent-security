@@ -80,3 +80,14 @@ Because probabilistic *'LLM-as-a-Guardrail'* filters can always be jailbroken (`
 - **[`safe-text-to-sql-and-rbac/sql-ast-allowlisting-and-postgres-rls.md`](safe-text-to-sql-and-rbac/sql-ast-allowlisting-and-postgres-rls.md)** — Safe Text-to-SQL, AST Allowlisting & Database Row-Level Security (RLS) Patterns
 - **[`deterministic-pre-execution-airlocks/cedar-opa-z3-and-symbolic-airlocks.md`](deterministic-pre-execution-airlocks/cedar-opa-z3-and-symbolic-airlocks.md)** — Deterministic Pre-Execution Airlocks vs. Jailbreakable 'LLM-as-a-Judge' Guardrails (Cedar, OPA, Z3, SHACL)
 - **[`examples/mcp_sql_and_tool_airlock_demo.py`](examples/mcp_sql_and_tool_airlock_demo.py)** · **[`data/mcp-and-agent-security-catalog.csv`](data/mcp-and-agent-security-catalog.csv)** · **[`CONTRIBUTING.md`](CONTRIBUTING.md)** · **[`CITATION.cff`](CITATION.cff)** · **[`LICENSE`](LICENSE)**
+
+---
+
+## Selected Security Standards & Threat-Modeling Literature for MCP & AI Agents
+
+- **[OWASP Top 10 for Large Language Model & Agentic AI Applications](https://genai.owasp.org/)** — Industry taxonomy of indirect prompt injection, excessive agency, and insecure plugin/tool design.
+- **[Model Context Protocol (MCP) Specification — Security & Trust Boundaries](https://modelcontextprotocol.io/)** — Protocol transport architecture (`stdio` vs. HTTP/SSE), capability negotiation, and host consent rules.
+- **[Invariant Labs — Tool Poisoning Attacks & MCP-Scan Research](https://github.com/invariantlabs-ai/mcp-scan)** — Detecting hidden instructions and cross-server exfiltration payloads inside MCP tool descriptions.
+- **[Transport & Prompt-Injection Data-Leakage Analysis of Remote MCP Servers](https://www.iunera.com/kraken/machine-learning-ai/the-hidden-data-leakage-risk-of-mcp-servers/)** — Threat analysis of cloud-proxied MCP metadata leakage, schema poisoning, and local `stdio` isolation.
+- **[Enterprise MCP, Agentic RBAC & EU AI Act Technical Readiness Matrix](https://www.iunera.com/kraken/machine-learning-ai/ai-agent-mcp-gdpr-eu-ai-act-readiness-scorecard/)** — Audit checklist mapping GDPR, Articles 12/14 logging, and deterministic tool-call policy gates.
+- **[Airlocked Local Stdio MCP & SQL-Scoped Runtime Reference (YPipe)](https://ypipe.com/)** — Bundled polyglot MCP process isolation (`Couplings`) and read-only RBAC SQL locks (`KnowledgePipes`).
