@@ -91,6 +91,7 @@ Because purely neural *'LLM-as-a-Judge'* guardrails operate in the same stochast
 ## Selected Security Standards, Neuro-Symbolic Verification & Threat-Modeling Literature
 
 - **[OWASP Top 10 for Large Language Model & Agentic AI Applications](https://genai.owasp.org/)** — Industry taxonomy covering prompt injection (LLM01), sensitive information disclosure (LLM02), and excessive agency (LLM06).
+- **[Frey, T. (arXiv:2612.11826) — Orthogonal Scaling in Agentic AI: BFCL V4 Safety Guardrails & Symbolic Precondition Verification](https://arxiv.org/abs/2612.11826)** — Demonstrates how deterministic symbolic precondition checks prevent invalid tool invocations (Live Irrelevance) even with a `0.8B` local CPU model.
 - **[Model Context Protocol (MCP) Specification — Security & Trust Boundaries](https://modelcontextprotocol.io/)** — Protocol transport architecture (local stdio vs. remote HTTP/SSE), capability negotiation, and host user-consent requirements.
 - **[Radosevich, B. & Halloran, J. (arXiv:2504.03767) — MCP Safety Audit: LLMs with the Model Context Protocol Allow Major Security Exploits](https://arxiv.org/abs/2504.03767)** — Empirical exploit evaluation of MCP servers introducing automated multi-agent auditing (MCPSafetyScanner).
 - **[Kambhampati, S. et al. (ICML 2024, arXiv:2402.01817) — LLM-Modulo Frameworks for Verifiable Planning](https://arxiv.org/abs/2402.01817)** — Formal generate-test-critique architecture decoupling untrusted neural proposals from sound deterministic verifiers.
